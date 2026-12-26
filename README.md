@@ -4,7 +4,9 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Full-Stack+Web+Developer;+Java+%26+Jakarta+EE+Enthusiast;Building+clean+web+apps)](https://git.io/typing-svg)
 
 
-
+<p align="center">
+  <img src="" alt="Photo de profil" width="150" />
+</p>
 
 
 # 💫 About Me:
