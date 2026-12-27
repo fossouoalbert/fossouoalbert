@@ -5,7 +5,7 @@
 
 
 <p align="center">
-  <img src="1798396946185.jpeg" alt="Photo de profil" width="150" />
+  <img src="1798396946185.jpg" alt="Photo de profil" width="150" />
 </p>
 
 
